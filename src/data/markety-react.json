@@ -2436,6 +2436,17 @@
     "address": "Wrocławska 36A, 55-140 Żmigród",
     "latitude": 51.465876,
     "longitude": 16.905260
+  },
+  {
+    "id": 272,
+    "name": "Żmigród 2",
+    "managerPhone": "",
+    "deputyPhone": "",
+    "address": "Kolejowa 10B, 55-140 Żmigród",
+    "latitude": 51.474452,
+    "longitude": 16.905353
   }
+
+  
   
 ]
