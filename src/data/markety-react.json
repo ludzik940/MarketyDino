@@ -2427,5 +2427,16 @@
       "768-570-571",
       "768-763-923"
     ]
-  }
+  },
+  {
+    "id": 271,
+    "name": "Żmigród 3",
+    "managerPhone": "786-120-058",
+    "deputyPhone": "",
+    "address": "Wrocławska 36A, 55-140 Żmigród",
+    "latitude": 51.465876,
+    "longitude": 16.905260
+
+  },
+  
 ]
